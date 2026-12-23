@@ -1,3 +1,4 @@
+
 import { motion } from 'framer-motion'
 import {
   Github,
@@ -59,9 +60,7 @@ export default function App() {
             HEMA <span className="text-violet-400">R.</span>
           </h1>
 
-          {/* UPDATED ACADEMIC INTRODUCTION */}
           <div className="mt-6 max-w-md space-y-4">
-
             <div>
               <h2 className="text-2xl md:text-3xl font-bold leading-snug">
                 Motivated Second-Year
@@ -84,10 +83,9 @@ export default function App() {
             </p>
 
             <p className="text-gray-400 text-sm leading-7">
-  Transforming creative ideas into meaningful digital experiences
-  through technology and AI.
-</p>
-
+              Transforming creative ideas into meaningful digital experiences
+              through technology and AI.
+            </p>
           </div>
 
           <div className="flex flex-wrap gap-4 mt-9">
@@ -125,10 +123,10 @@ export default function App() {
 
           <div className="relative w-64 h-80 rounded-t-full rounded-b-2xl border border-violet-400/50 bg-gradient-to-br from-violet-900 via-slate-900 to-blue-950 flex flex-col items-center justify-center shadow-[0_0_80px_rgba(139,92,246,0.25)]">
             <img
-  src="/hema.jpeg "
-  alt="Hema R"
-  className="w-full h-full object-cover object-top rounded-t-full rounded-b-2xl"
-/>
+              src="/hema.jpeg"
+              alt="Hema R"
+              className="w-full h-full object-cover object-top rounded-t-full rounded-b-2xl"
+            />
           </div>
 
           <div className="absolute top-12 -right-2 bg-slate-900 border border-white/10 rounded-xl p-4 text-sm text-violet-300">
@@ -452,18 +450,31 @@ export default function App() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-14">
 
+            {/* NPTEL CERTIFICATIONS */}
             <div className="border border-violet-400/30 bg-white/[0.03] rounded-2xl p-7 hover:border-violet-400 transition">
               <div className="text-violet-400 text-3xl mb-5">✦</div>
               <h3 className="text-xl font-bold">NPTEL Certifications</h3>
               <p className="text-gray-400 text-sm mt-3">3 Certifications</p>
 
               <ul className="text-gray-300 text-sm mt-6 space-y-4">
-                <li>• Digital Circuits – Elite</li>
-                <li>• Programming in Java – Elite + Gold</li>
-                <li>• The Joy of Computing using Python – Elite</li>
+                <li className="flex items-center gap-2">
+                  <span>• Digital Circuits – Elite</span>
+                  <span className="text-xl">🏅</span>
+                </li>
+
+                <li className="flex items-center gap-2">
+                  <span>• Programming in Java – Elite + Gold</span>
+                  <span className="text-xl">🥇</span>
+                </li>
+
+                <li className="flex items-center gap-2">
+                  <span>• The Joy of Computing using Python – Elite</span>
+                  <span className="text-xl">🏅</span>
+                </li>
               </ul>
             </div>
 
+            {/* TECHNICAL CERTIFICATIONS */}
             <div className="border border-violet-400/30 bg-white/[0.03] rounded-2xl p-7 hover:border-violet-400 transition">
               <div className="text-blue-400 text-3xl mb-5">⌘</div>
               <h3 className="text-xl font-bold">Technical Certifications</h3>
@@ -479,6 +490,7 @@ export default function App() {
               </ul>
             </div>
 
+            {/* TYPEWRITING CERTIFICATIONS */}
             <div className="border border-violet-400/30 bg-white/[0.03] rounded-2xl p-7 hover:border-violet-400 transition">
               <div className="text-purple-400 text-3xl mb-5">⌨</div>
               <h3 className="text-xl font-bold">Typewriting Certifications</h3>
@@ -688,7 +700,6 @@ export default function App() {
         </span>
         <span>© 2026 HEMA R. All rights reserved.</span>
       </footer>
-
     </main>
   )
 }
